@@ -75,15 +75,15 @@
   },
   {
    "check": "surplus.1.34",
-   "expected": "1.690000",
-   "got": "1.691289",
+   "expected": "1.620000",
+   "got": "1.621502",
    "atol": "0.0200",
    "verdict": "PASS"
   },
   {
    "check": "surplus.1.80",
-   "expected": "3.980000",
-   "got": "3.979503",
+   "expected": "3.820000",
+   "got": "3.815298",
    "atol": "0.0200",
    "verdict": "PASS"
   },

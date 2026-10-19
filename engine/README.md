@@ -57,11 +57,11 @@ python -m kronos_toolkit.verify.regression
 ```
 
 ```
-breeder.Q            3.423913   (dt_evaluator config 22021)
-breeder.P_fus_MW    88.660424
+breeder.Q            3.076326   (dt_evaluator config 22021)
+breeder.P_fus_MW    85.040577
 burner.Q_E           1.318121   (mirror M-45 design point)
 burner.P_fus_MW   4298.499304
-surplus.1.80         3.979503   (net-TBR → kg-T/fpy)
+surplus.1.80         3.815298   (net-TBR → kg-T/fpy)
 neutronics.net_tbr   0.742400   (3-D blanket, H1 anchor)
 ...                             ALL PASS (19/19)
 ```
