@@ -2696,7 +2696,7 @@ var EVID={
 var IPCARDS=[
  ['Open science','All physics, code and data are deposited under CC BY 4.0 — anyone can reproduce the design point.',['deposits','2 Zenodo DOIs'],'pass'],
  ['Granted patent','US 12,009,112 — issued. Foundational method protection.',['status','GRANTED'],'pass'],
- ['Protected implementations','Filed — Omnibus, U.S. Application No. 64/128,097 (Patent Pending): magnets, DEC, fuel cycle, control. Open results, protected build.',['posture','open but protected'],'gate']
+ ['Protected implementations','Filed — Patent pending: magnets, DEC, fuel cycle, control. Open results, protected build.',['posture','open but protected'],'gate']
 ];
 function renderEvidence(){
   var e=EVID[M],d=DP[M],cf=WBCFG[M];
@@ -2866,7 +2866,7 @@ var CORPUS=[
  ['burner','The three housings are the 55 m Reference, the 440 m Aegis, and the 1400 m MetroVolt.','M-45'],
  ['burner','Te/Ti is 0.998 — near-thermal, equipartition-dominated at density 2.6e20.','M-45'],
  ['both','All physics, code and data are deposited openly under CC BY 4.0 on Zenodo. Breeder DOI 10.5281/zenodo.21746157, burner 10.5281/zenodo.21746479.','open deposits'],
- ['both','One granted patent (US 12,009,112) plus filed application Omnibus No. 64/128,097 (Patent Pending) covering the engineering implementations — open results, protected build.','IP register'],
+ ['both','One granted patent (US 12,009,112) plus a filed application (patent pending) covering the engineering implementations — open results, protected build.','IP register'],
  ['both','Fusion has no combustion, so operational carbon is near-zero; embodied carbon is in the nuclear/wind class (about 12 gCO2eq/kWh).','environmental LCA'],
  ['both','The AI/ML control stack has eight layers, L0 foundation to L7 ecosystem, with a human always on the loop and three deterministic safety nets (rules clamp, VOx quench bypass, data-diode airgap) that need no AI to fire.','AI/ML architecture'],
  ['both','The two machines are a breeder (Hyperion, D–T spherical tokamak, makes tritium and helium-3) and a burner (Aegis/MetroVolt, D–3He tandem mirror, makes electricity). Fuel follows purpose.','product taxonomy']
@@ -4149,7 +4149,7 @@ function renderAbout(){
   // patents & IP — portfolio (source of truth)
   var PAT=[
     ['granted','U.S. Patent 12,009,112','Foundational method — issued.'],
-    ['pending','U.S. Application No. 64/128,097 (Omnibus)','Engineering implementations — magnets, DEC, fuel cycle, control — Patent Pending.']
+    ['pending','Filed application (patent pending)','Engineering implementations — magnets, DEC, fuel cycle, control — Patent Pending.']
   ];
   document.getElementById('about-ip').innerHTML=
     '<div class="card" style="padding:0;margin-bottom:12px"><div style="overflow-x:auto"><table class="score"><thead><tr><th>Status</th><th>Reference</th><th>Scope</th></tr></thead><tbody>'+
@@ -4254,7 +4254,7 @@ function renderBenchmarks(){
 /* ================= MILESTONES (#10) ================= */
 var MSITEMS=[
  ['done','Patent portfolio — granted','U.S. Patent <b>12,009,112</b> issued (foundational method).'],
- ['done','Patent portfolio — filed','Omnibus, U.S. Application <b>No. 64/128,097</b> — Patent Pending (implementations).'],
+ ['done','Patent portfolio — filed','Filed application — patent pending (implementations).'],
  ['done','Five open deposits published','Breeder, burner, REBCO, DEC and AI/ML/Quantum records — live on Zenodo, CC BY 4.0.'],
  ['done','Design freeze','Publication design freeze (Aug 2026) — the frozen point every panel reproduces.'],
  ['done','Reproducibility verified','<b>182 / 182</b> integrity checks pass; Tier-1 byte + Tier-2 tolerance.'],
